@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campus Bites</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_reserve">Reserve</string>
+    <string name="nav_contact">Contact</string>
+
+    <string name="title_menu">Menu</string>
+    <string name="title_cart">My Cart</string>
+    <string name="title_reserve">Table Reservation</string>
+    <string name="title_contact">Contact Us</string>
+
+    <string name="logo_description">Campus Bites logo</string>
+    <string name="welcome_title">Welcome to Campus Bites</string>
+    <string name="tagline">Your campus cafeteria, one tap away</string>
+    <string name="about_title">About the App</string>
+    <string name="app_description">Campus Bites lets you browse the cafeteria menu, add meals to your cart and see the total before you reach the counter. You can also reserve a table between lectures and get notified when your order is ready, so you spend less time waiting in line.</string>
+    <string name="services_title">Our Services</string>
+    <string name="service_menu">Menu</string>
+    <string name="service_menu_desc">Meals, snacks and drinks</string>
+    <string name="service_cart">My Cart</string>
+    <string name="service_cart_desc">Review and place orders</string>
+    <string name="service_reserve">Reserve</string>
+    <string name="service_reserve_desc">Book a table in advance</string>
+    <string name="service_contact">Contact</string>
+    <string name="service_contact_desc">Reach the team</string>
+
+    <string name="slide1_title">Fresh meals every day</string>
+    <string name="slide1_text">Kabsa, burgers, wraps and more</string>
+    <string name="slide2_title">Coffee and tea on the go</string>
+    <string name="slide2_text">Order ahead and skip the line</string>
+    <string name="slide3_title">Reserve your table</string>
+    <string name="slide3_text">Guaranteed seat between lectures</string>
+
+    <string name="search_hint">Search meals, snacks, drinks…</string>
+    <string name="all">All</string>
+    <string name="sort_by">Sort:</string>
+    <string name="no_results">No items match your search.\nTry another keyword or category.</string>
+    <string name="add">Add</string>
+    <string name="no_ratings_yet">No ratings yet</string>
+    <string name="rating_short">★ %1$.1f (%2$d)</string>
+    <string name="added_to_cart">%1$s added to cart</string>
+    <string name="added_quantity_to_cart">%1$d × %2$s added to cart</string>
+    <string name="view_cart">View cart</string>
+
+    <string name="calories_format">%1$d kcal</string>
+    <string name="description_title">Description</string>
+    <string name="quantity">Quantity</string>
+    <string name="decrease">Decrease quantity</string>
+    <string name="increase">Increase quantity</string>
+    <string name="add_to_cart_total">Add to cart • %1$s</string>
+    <string name="ratings_title">Ratings &amp; Reviews</string>
+    <string name="write_review">Write a review</string>
+    <string name="no_reviews">Be the first to review this item.</string>
+    <string name="review_dialog_title">Rate %1$s</string>
+    <string name="your_name">Your name</string>
+    <string name="your_comment">Comment (optional)</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_rating">Please choose a star rating.</string>
+    <string name="review_thanks">Thanks for your review!</string>
+
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_text">Browse the menu and add something tasty.</string>
+    <string name="browse_menu">Browse Menu</string>
+    <string name="unit_price">%1$s each</string>
+    <string name="remove">Remove item</string>
+    <string name="total_label">Total</string>
+    <string name="place_order">Place Order</string>
+    <string name="confirm_order_title">Confirm order</string>
+    <string name="confirm_order_message">Your total is %1$s. Place the order now?</string>
+    <string name="order_placed">Order #%1$d placed. We\'ll notify you when it\'s ready.</string>
+    <string name="order_received_title">Order #%1$d received</string>
+    <string name="order_received_text">The cafeteria is preparing your order.</string>
+    <string name="order_ready_title">Order #%1$d is ready!</string>
+    <string name="order_ready_text">Your order is ready for pickup at the cafeteria counter.</string>
+
+    <string name="reserve_title">Reserve a Table</string>
+    <string name="reserve_subtitle">Pick a date, time and seating area to book a table at the cafeteria.</string>
+    <string name="student_name">Full name</string>
+    <string name="student_id">Student ID</string>
+    <string name="reservation_date">Date</string>
+    <string name="time_slot">Time</string>
+    <string name="guests">Guests</string>
+    <string name="seating_area">Seating area</string>
+    <string name="notes_optional">Notes (optional)</string>
+    <string name="confirm_reservation">Confirm Reservation</string>
+    <string name="my_reservations">My Upcoming Reservations</string>
+    <string name="no_reservations">You have no upcoming reservations.</string>
+    <string name="select_date_hint">Select a date to check table availability.</string>
+    <string name="error_required">This field is required</string>
+    <string name="error_student_id">Enter a valid 9-digit student ID</string>
+    <string name="error_date">Please choose a date</string>
+    <string name="error_time_passed">That time has already passed. Please choose a later time.</string>
+    <string name="error_no_tables">No tables are left in this area at that time. Try another time or area.</string>
+    <string name="reservation_success">Table %1$d in %2$s is reserved for you.</string>
+    <string name="reservation_for">Reserved for %1$s (%2$s)</string>
+    <string name="cancel_reservation">Cancel reservation</string>
+    <string name="cancel_reservation_title">Cancel reservation?</string>
+    <string name="cancel_reservation_message">Your table will be released for other students.</string>
+    <string name="keep">Keep it</string>
+    <string name="reservation_cancelled">Reservation cancelled</string>
+    <string name="reservation_confirmed_title">Table reserved</string>
+    <string name="reservation_reminder_title">Reservation reminder</string>
+    <string name="reservation_reminder_text">Your table is waiting at %1$s: Table %2$d, %3$s.</string>
+
+    <string name="contact_title">Get in Touch</string>
+    <string name="contact_subtitle">Questions, suggestions or problems? Contact the Campus Bites team.</string>
+    <string name="reach_us_title">Reach Us</string>
+    <string name="message_title">Send Us a Message</string>
+    <string name="your_message">Your message</string>
+    <string name="send_message">Send Message</string>
+    <string name="btn_email">Email</string>
+    <string name="btn_phone">Call</string>
+    <string name="btn_x">X (Twitter)</string>
+    <string name="btn_instagram">Instagram</string>
+    <string name="btn_location">Find us on the map</string>
+    <string name="email_subject">Campus Bites inquiry</string>
+    <string name="feedback_subject">Campus Bites feedback</string>
+    <string name="no_app_found">No app found to open this.</string>
+
+    <string name="contact_email" translatable="false">campusbites.team@example.com</string>
+    <string name="contact_phone" translatable="false">+966000000000</string>
+    <string name="contact_x_url" translatable="false">https://x.com/your_account</string>
+    <string name="contact_instagram_url" translatable="false">https://www.instagram.com/your_account</string>
+    <string name="contact_location_query" translatable="false">Imam Mohammad Ibn Saud Islamic University, Riyadh</string>
+
+    <string name="channel_orders">Order updates</string>
+    <string name="channel_orders_desc">Tells you when your order is received and ready</string>
+    <string name="channel_reservations">Reservation reminders</string>
+    <string name="channel_reservations_desc">Confirms reservations and reminds you before your time</string>
+
+
+    <plurals name="items_found">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <plurals name="cart_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <plurals name="rating_summary">
+        <item quantity="one">%1$.1f out of 5 • %2$d review</item>
+        <item quantity="other">%1$.1f out of 5 • %2$d reviews</item>
+    </plurals>
+
+    <plurals name="tables_available">
+        <item quantity="one">%1$d of %2$d tables available</item>
+        <item quantity="other">%1$d of %2$d tables available</item>
+    </plurals>
+
+    <plurals name="reservation_details">
+        <item quantity="one">Table %1$d in %2$s on %3$s for %4$d guest.</item>
+        <item quantity="other">Table %1$d in %2$s on %3$s for %4$d guests.</item>
+    </plurals>
+
+    <plurals name="reservation_row">
+        <item quantity="one">%1$s • Table %2$d • %3$d guest</item>
+        <item quantity="other">%1$s • Table %2$d • %3$d guests</item>
+    </plurals>
+</resources>

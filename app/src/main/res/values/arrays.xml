@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="sort_options">
+        <item>Recommended</item>
+        <item>Price: low to high</item>
+        <item>Price: high to low</item>
+        <item>Top rated</item>
+    </string-array>
+
+    <string-array name="seating_areas">
+        <item>Indoor Hall</item>
+        <item>Outdoor Terrace</item>
+        <item>Quiet Study Zone</item>
+    </string-array>
+
+</resources>

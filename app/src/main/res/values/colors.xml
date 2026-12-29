@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#EF6C00</color>
+    <color name="primary_dark">#BF4A00</color>
+    <color name="primary_container">#FFE0C2</color>
+    <color name="secondary">#00897B</color>
+    <color name="secondary_container">#C8ECE6</color>
+
+    <color name="background">#FFF8F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_container">#FFF1E5</color>
+    <color name="surface_container_high">#FBE9DA</color>
+    <color name="surface_container_highest">#F5E0CF</color>
+    <color name="surface_variant">#F3E2D4</color>
+    <color name="outline">#8E7868</color>
+    <color name="outline_variant">#E3CDBD</color>
+
+    <color name="text_primary">#2B1D14</color>
+    <color name="text_secondary">#6F5E52</color>
+    <color name="divider">#EADBCF</color>
+    <color name="star">#FFB300</color>
+    <color name="success">#2E7D32</color>
+    <color name="error">#C62828</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="scrim_dark">#99000000</color>
+
+    <color name="cat_meals">#EF6C00</color>
+    <color name="cat_snacks">#F2A007</color>
+    <color name="cat_beverages">#00897B</color>
+    <color name="cat_desserts">#D81B60</color>
+
+    <color name="slide_meals_bg">#EF6C00</color>
+    <color name="slide_meals_accent">#F98B2E</color>
+    <color name="slide_drinks_bg">#00695C</color>
+    <color name="slide_drinks_accent">#13897A</color>
+    <color name="slide_tables_bg">#6D4C41</color>
+    <color name="slide_tables_accent">#8A675B</color>
+    <color name="launcher_bg">#EF6C00</color>
+</resources>
